@@ -1,36 +1,34 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-11-30T06:00:14.213636+00:00",
+  "__generated_at": "2026-11-30T10:52:20.742694+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-11-30T06:00:08.568996+00:00",
+  "last_fetched": "2026-11-30T10:52:19.800030+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
   "updates": [
     {
+      "id": "rt-c6dd84ec1bbefffc",
+      "time": "2026-11-27T14:32:46.000Z",
+      "title_en": "3 dead in suspected hantavirus outbreak aboard a cruise ship: What to know - ABC News - Breaking News, Latest News and Videos",
+      "body_en": "3 dead in suspected hantavirus outbreak aboard a cruise ship: What to know ABC News - Breaking News, Latest News and Videos",
+      "summary_zh": "邮轮疑似汉坦病毒疫情致 3 人死亡。",
+      "key_facts_zh": [
+        "邮轮",
+        "死亡 3 例"
+      ],
+      "signal_strength": "high"
+    },
+    {
       "id": "rt-194d58edd52a3b8a",
       "time": "2026-11-20T08:00:00.000Z",
       "title_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
       "body_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius Gavi, the Vaccine Alliance",
-      "summary_zh": "科学家解析 MV Hondius 号邮轮上汉坦病毒传播过程。",
+      "summary_zh": "科学家解析 MV Hondius 号邮轮上汉坦病毒传播途径。",
       "key_facts_zh": [
-        "邮轮",
-        "汉坦病毒",
-        "传播"
-      ],
-      "signal_strength": "medium"
-    },
-    {
-      "id": "rt-324c3e7a88a13615",
-      "time": "2026-11-18T08:00:00.000Z",
-      "title_en": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina - CIDRAP",
-      "body_en": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina CIDRAP",
-      "summary_zh": "分析称邮轮疫情毒株与阿根廷疫情毒株无明确关联。",
-      "key_facts_zh": [
-        "阿根廷",
-        "邮轮",
-        "毒株"
+        "MV Hondius",
+        "传播途径"
       ],
       "signal_strength": "medium"
     },
@@ -39,7 +37,7 @@
       "time": "2026-11-14T00:00:00.000Z",
       "title_en": "CDC NNDSS — Hantavirus infection (US, 2026 week 46): 0 new, 1 YTD",
       "body_en": "Weekly aggregate from CDC NNDSS table for \"Hantavirus infection, non-hantavirus pulmonary syndrome\". Current week: 0. YTD 2026: 1.",
-      "summary_zh": "美国 CDC 周报：2026 年第 46 周汉坦病毒感染新增 0 例，累计 1 例。",
+      "summary_zh": "美国 CDC 通报第 46 周汉坦病毒感染新增 0 例，年内累计 1 例。",
       "key_facts_zh": [
         "美国 CDC",
         "新增 0 例",
@@ -48,67 +46,27 @@
       "signal_strength": "high"
     },
     {
-      "id": "rt-d25a9c9fe32543c2",
-      "time": "2026-11-13T08:00:00.000Z",
-      "title_en": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
-      "body_en": "Human-to-human hantavirus spread confirmed on cruise ship Medical Xpress",
-      "summary_zh": "邮轮上确认出现汉坦病毒人际传播。",
-      "key_facts_zh": [
-        "邮轮",
-        "人际传播",
-        "确诊"
-      ],
-      "signal_strength": "high"
-    },
-    {
       "id": "rt-c84edd4a61b4bd3a",
       "time": "2026-11-12T08:00:00.000Z",
       "title_en": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 - Science | AAAS",
       "body_en": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 Science | AAAS",
-      "summary_zh": "2026 年 4 至 5 月邮轮旅行关联汉坦病毒肺综合征疫情。",
+      "summary_zh": "研究确认 2026 年 4 至 5 月邮轮旅行关联汉坦病毒肺综合征疫情。",
       "key_facts_zh": [
         "邮轮",
-        "肺综合征",
-        "疫情"
+        "汉坦病毒肺综合征"
       ],
       "signal_strength": "high"
-    },
-    {
-      "id": "rt-9c0569355dc27c9a",
-      "time": "2026-11-12T08:00:00.000Z",
-      "title_en": "Andes hantavirus outbreak examined by scientists through its genome - Le Monde.fr",
-      "body_en": "Andes hantavirus outbreak examined by scientists through its genome Le Monde.fr",
-      "summary_zh": "科学家通过基因组分析安第斯汉坦病毒疫情。",
-      "key_facts_zh": [
-        "安第斯病毒",
-        "基因组",
-        "疫情"
-      ],
-      "signal_strength": "medium"
-    },
-    {
-      "id": "rt-62e09a1efe81d8e3",
-      "time": "2026-11-12T08:00:00.000Z",
-      "title_en": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia - Science Media Centre España",
-      "body_en": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia Science Media Centre España",
-      "summary_zh": "两项研究详述 Hondius 号邮轮疫情传播，并溯源至巴塔哥尼亚。",
-      "key_facts_zh": [
-        "邮轮",
-        "巴塔哥尼亚",
-        "基因谱系"
-      ],
-      "signal_strength": "medium"
     },
     {
       "id": "rt-97aed78c06e00663",
       "time": "2026-11-12T08:00:00.000Z",
       "title_en": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak - Science | AAAS",
       "body_en": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak Science | AAAS",
-      "summary_zh": "巴塔哥尼亚北部安第斯病毒谱系本地循环与邮轮疫情相关。",
+      "summary_zh": "研究称巴塔哥尼亚北部安第斯病毒谱系本地循环关联邮轮疫情。",
       "key_facts_zh": [
-        "巴塔哥尼亚",
+        "阿根廷",
         "安第斯病毒",
-        "邮轮"
+        "MV Hondius"
       ],
       "signal_strength": "medium"
     },
@@ -117,7 +75,7 @@
       "time": "2026-11-09T08:00:00.000Z",
       "title_en": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts - Forbes",
       "body_en": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts Forbes",
-      "summary_zh": "福布斯报道邮轮汉坦病毒疫情未发现扩散，接触者风险低。",
+      "summary_zh": "邮轮汉坦疫情未发现扩散，接触者风险低。",
       "key_facts_zh": [
         "邮轮",
         "未扩散",
