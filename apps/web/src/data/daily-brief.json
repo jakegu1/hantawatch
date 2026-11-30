@@ -1,6 +1,6 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-11-29T23:40:23.718830+00:00",
+  "__generated_at": "2026-11-30T06:00:14.210970+00:00",
   "date": "2026-11-30",
   "distanceDeltaKm": 0,
   "hpiDelta": 0,
@@ -11,17 +11,17 @@
   "daysSinceLastIntlAlert": 151,
   "whoDaysSinceOfficialUpdate": 151,
   "cluesLast24h": 5,
-  "headline24h": "科学家解析 MV Hondius 号邮轮上汉坦病毒传播过程。",
+  "headline24h": "",
   "structuralLine": "最近相关输入监测在法国（确诊输入），距中国大陆约 8,400 km；源头仍为MV Hondius 邮轮安第斯型聚集疫情，距中国约 16,500 km，HPI 指数持平（当前 31，一般关注），国内 HFRS 处于基线正常范围。",
-  "latestChange": "11月29日至30日无新增官方确认；11月27日有邮轮疑似暴发致3人死亡报道，属既有聚集回顾，非新增。",
-  "situation": "WHO 数据更新间隔较长，期间由各国卫生部公告与 ArcGIS 监测补足；西班牙、法国、荷兰、南非、瑞士等维持随访，邮轮相关接触者仍在监测中，待 WHO 复核。",
-  "riskJudgment": "中国大陆无相关病例，普通公众风险低；国内 HFRS 处于基线正常范围，无需特别防护。",
+  "latestChange": "11月29日至30日无新增官方确认；11月20日有科学家解析邮轮传播过程报道，属既有聚集回顾。",
+  "situation": "WHO 数据更新间隔较长，期间由各国卫生部公告与 ArcGIS 监测补足；西班牙、法国输入病例随访仍在进行，邮轮相关人群继续监测，待 WHO 复核。",
+  "riskJudgment": "中国大陆无相关病例，普通公众暴露风险低；国内 HFRS 处于基线正常范围，无需特别防护。",
   "newCases": "11月30日无新增确诊或初筛阳性；邮轮3例死亡为既有聚集回顾。",
   "sourceSummary": "主要依据 WHO DON、各国卫生部公告及 ArcGIS 专业监测。",
   "shareLine": "WHO 7/2公布累计13例（151天前）；其后暂无新增待复核确诊，荷兰、南非、瑞士为随访更新；中国大陆无相关病例，国内HFRS基线正常。",
   "watchFocus": [
-    "邮轮随访进展",
-    "WHO 数据复核",
+    "WHO 复核进展",
+    "邮轮接触者随访",
     "国内 HFRS 基线"
   ],
   "evidence": [
