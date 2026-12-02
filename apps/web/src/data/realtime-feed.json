@@ -1,9 +1,9 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-02T12:06:58.986111+00:00",
+  "__generated_at": "2026-12-02T14:53:08.931738+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-02T12:06:58.325020+00:00",
+  "last_fetched": "2026-12-02T14:53:06.689605+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
@@ -22,15 +22,6 @@
       "time": "2026-12-01T21:30:00.000Z",
       "title_en": "When the Next Virus Emerges, These Geneva Experts Are Often Among the First to Investigate It | Newswise - Newswise",
       "body_en": "When the Next Virus Emerges, These Geneva Experts Are Often Among the First to Investigate It | Newswise Newswise",
-      "summary_zh": "[翻译失败 · 请参考英文原文]",
-      "key_facts_zh": [],
-      "signal_strength": "medium"
-    },
-    {
-      "id": "rt-e24f7547c50868c1",
-      "time": "2026-12-01T20:00:31.000Z",
-      "title_en": "Maxwell Biosciences Awarded ~$3 Million Military Grant for Deadly Virus Therapeutic Safety and Efficacy: Andes Virus/Hantavirus, Lassa Virus, Crimean-Congo Hemorrhagic Fever Virus, Severe Fever with Thrombocytopenia Syndrome Virus - The Glo",
-      "body_en": "Maxwell Biosciences Awarded ~$3 Million Military Grant for Deadly Virus Therapeutic Safety and Efficacy: Andes Virus/Hantavirus, Lassa Virus, Crimean-Congo Hemorrhagic Fever Virus, Severe Fever with Thrombocytopenia Syndrome Virus The Globe and Mail",
       "summary_zh": "[翻译失败 · 请参考英文原文]",
       "key_facts_zh": [],
       "signal_strength": "medium"
@@ -90,19 +81,10 @@
       "signal_strength": "medium"
     },
     {
-      "id": "rt-d25a9c9fe32543c2",
-      "time": "2026-11-13T08:00:00.000Z",
-      "title_en": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
-      "body_en": "Human-to-human hantavirus spread confirmed on cruise ship Medical Xpress",
-      "summary_zh": "[翻译失败 · 请参考英文原文]",
-      "key_facts_zh": [],
-      "signal_strength": "medium"
-    },
-    {
-      "id": "rt-9c0569355dc27c9a",
+      "id": "rt-62e09a1efe81d8e3",
       "time": "2026-11-12T08:00:00.000Z",
-      "title_en": "Andes hantavirus outbreak examined by scientists through its genome - Le Monde.fr",
-      "body_en": "Andes hantavirus outbreak examined by scientists through its genome Le Monde.fr",
+      "title_en": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia - Science Media Centre España",
+      "body_en": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia Science Media Centre España",
       "summary_zh": "[翻译失败 · 请参考英文原文]",
       "key_facts_zh": [],
       "signal_strength": "medium"

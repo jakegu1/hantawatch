@@ -1,8 +1,8 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-01T14:06:41.932499+00:00",
-  "lastCollectedAt": "2026-12-01T14:06:41.928356+00:00",
-  "lastCollectedAtCn": "2026-12-01T22:06:41.928362+08:00",
+  "__generated_at": "2026-12-02T14:53:08.931176+00:00",
+  "lastCollectedAt": "2026-12-02T14:53:08.926216+00:00",
+  "lastCollectedAtCn": "2026-12-02T22:53:08.926248+08:00",
   "sources": {
     "who_don": {
       "entries": 5,
@@ -12,19 +12,19 @@
       "ok": false
     },
     "news_leads": {
-      "entries": 4,
-      "ok": true,
+      "entries": 0,
+      "ok": false,
       "perQuery": [
         {
           "query": "汉坦病毒",
           "hl": "zh-CN",
-          "fetched": 100,
+          "fetched": 0,
           "blocked": 0,
-          "no_signal": 17,
+          "no_signal": 0,
           "duplicate": 0,
-          "non_authoritative": 4,
-          "kept": 4,
-          "ok": true
+          "non_authoritative": 0,
+          "kept": 0,
+          "ok": false
         }
       ]
     },
@@ -32,15 +32,7 @@
       "entries": 12,
       "ok": true,
       "okCount": 9,
-      "checkedAt": "2026-12-01T14:06:23.472614+00:00"
-    },
-    "surveillance_leads": {
-      "entries": 0,
-      "ok": false
-    },
-    "feeds_light_run": {
-      "ok": true,
-      "at": "2026-12-01T14:06:41.928356+00:00"
+      "checkedAt": "2026-12-02T14:52:44.673815+00:00"
     }
   },
   "clusterCount": 1,
