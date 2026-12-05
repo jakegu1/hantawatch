@@ -13677,6 +13677,34 @@
         "source_url": "",
         "time": "2026-11-22T17:14:03.000Z"
       }
+    ],
+    "rt-45db0bf02a5352e0": [
+      {
+        "iso2": "NL",
+        "delta_confirmed": 0,
+        "delta_monitoring": 0,
+        "delta_deaths": 0,
+        "as_of": "2026-12-04",
+        "confidence": "low",
+        "reasoning_zh": "荷兰政府网站标题提及MV Hondius邮轮安第斯病毒疫情，未给出新增数字",
+        "update_id": "rt-45db0bf02a5352e0",
+        "source_url": "",
+        "time": "2026-12-04T15:59:03.000Z"
+      }
+    ],
+    "rt-bbbcf2714897294a": [
+      {
+        "iso2": null,
+        "delta_confirmed": 0,
+        "delta_monitoring": 0,
+        "delta_deaths": 0,
+        "as_of": "2026-12-03",
+        "confidence": "low",
+        "reasoning_zh": "汉坦病毒致病机制与防治综述文章，无疫情数字与国家信息",
+        "update_id": "rt-bbbcf2714897294a",
+        "source_url": "",
+        "time": "2026-12-03T11:34:07.000Z"
+      }
     ]
   }
 }
