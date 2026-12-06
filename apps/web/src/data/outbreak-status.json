@@ -1,6 +1,6 @@
 {
   "__generated_by": "hantawatch-collector",
-  "__generated_at": "2026-12-06T05:41:26.566264+00:00",
+  "__generated_at": "2026-12-06T15:11:08.577508+00:00",
   "outbreaks": [
     {
       "id": "mv-hondius-2026",
@@ -69,7 +69,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546745+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555403+00:00"
             }
           ]
         },
@@ -123,7 +123,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546759+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555417+00:00"
             }
           ]
         },
@@ -142,7 +142,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546783+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555424+00:00"
             }
           ]
         },
@@ -221,7 +221,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546701+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555339+00:00"
             }
           ]
         },
@@ -240,7 +240,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546716+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555358+00:00"
             }
           ]
         },
@@ -259,7 +259,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546725+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555371+00:00"
             }
           ]
         },
@@ -278,7 +278,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546732+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555384+00:00"
             }
           ]
         },
@@ -297,7 +297,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546739+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555395+00:00"
             }
           ]
         },
@@ -316,7 +316,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546752+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555410+00:00"
             }
           ]
         },
@@ -335,7 +335,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546790+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555430+00:00"
             }
           ]
         },
@@ -354,7 +354,7 @@
               "tier": "arcgis",
               "url": "",
               "sourceName": "ArcGIS ANDV Dashboard",
-              "retrievedAt": "2026-12-06T05:41:24.546796+00:00"
+              "retrievedAt": "2026-12-06T15:11:06.555436+00:00"
             }
           ]
         }
@@ -364,13 +364,13 @@
         "source": {
           "name": "WHO 疾病暴发新闻（DON）",
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
-          "retrievedAt": "2026-12-06T05:41:20.177164+00:00",
+          "retrievedAt": "2026-12-06T15:11:03.351055+00:00",
           "confidence": "official"
         },
         "headlineZh": ""
       },
       "provenance": {
-        "generatedAt": "2026-12-06T05:41:24.546817+00:00",
+        "generatedAt": "2026-12-06T15:11:06.555452+00:00",
         "contributors": [
           "who_don",
           "arcgis",
