@@ -19,8 +19,8 @@
           "query": "汉坦病毒",
           "hl": "zh-CN",
           "fetched": 100,
-          "blocked": 0,
-          "no_signal": 16,
+          "blocked": 1,
+          "no_signal": 15,
           "duplicate": 0,
           "non_authoritative": 5,
           "kept": 4,
@@ -33,6 +33,14 @@
       "ok": true,
       "okCount": 9,
       "checkedAt": "2026-12-09T03:10:41.556809+00:00"
+    },
+    "surveillance_leads": {
+      "entries": 1,
+      "ok": true
+    },
+    "feeds_light_run": {
+      "ok": true,
+      "at": "2026-12-09T03:11:02.840060+00:00"
     }
   },
   "clusterCount": 1,
