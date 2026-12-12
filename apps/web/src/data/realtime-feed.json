@@ -1,9 +1,9 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-12T19:10:17.263123+00:00",
+  "__generated_at": "2026-12-12T21:30:35.344892+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-12T19:10:16.405056+00:00",
+  "last_fetched": "2026-12-12T21:30:32.836729+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
@@ -13,11 +13,11 @@
       "time": "2026-12-04T15:59:03.000Z",
       "title_en": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius - Government.nl",
       "body_en": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius Government.nl",
-      "summary_zh": "荷兰政府通报 MV Hondius 邮轮安第斯病毒（汉坦病毒）疫情进展。",
+      "summary_zh": "荷兰政府通报邮轮 MV Hondius 上安第斯病毒（汉坦病毒）疫情进展。",
       "key_facts_zh": [
         "荷兰",
         "邮轮",
-        "疫情通报"
+        "安第斯病毒"
       ],
       "signal_strength": "high"
     },
@@ -39,7 +39,7 @@
       "time": "2026-11-20T08:00:00.000Z",
       "title_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
       "body_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius Gavi, the Vaccine Alliance",
-      "summary_zh": "Gavi 刊文分析汉坦病毒在 MV Hondius 邮轮上的传播途径。",
+      "summary_zh": "Gavi 刊文分析汉坦病毒在邮轮 MV Hondius 上的传播过程。",
       "key_facts_zh": [
         "Gavi",
         "邮轮",
@@ -55,7 +55,7 @@
       "summary_zh": "CIDRAP 分析称邮轮疫情毒株与阿根廷疫情毒株无明确关联。",
       "key_facts_zh": [
         "阿根廷",
-        "毒株",
+        "邮轮",
         "无明确关联"
       ],
       "signal_strength": "medium"
