@@ -1,9 +1,9 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-16T01:52:51.406986+00:00",
+  "__generated_at": "2026-12-16T06:15:16.672262+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-16T01:52:48.323945+00:00",
+  "last_fetched": "2026-12-16T06:15:16.064085+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
@@ -13,7 +13,7 @@
       "time": "2026-12-04T15:59:03.000Z",
       "title_en": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius - Government.nl",
       "body_en": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius Government.nl",
-      "summary_zh": "荷兰政府通报邮轮 MV Hondius 上安第斯病毒疫情最新进展。",
+      "summary_zh": "荷兰政府通报 MV Hondius 邮轮安第斯病毒疫情最新进展。",
       "key_facts_zh": [
         "荷兰",
         "邮轮",
@@ -26,7 +26,7 @@
       "time": "2026-11-28T00:00:00.000Z",
       "title_en": "CDC NNDSS — Hantavirus infection (US, 2026 week 48): 0 new, 1 YTD",
       "body_en": "Weekly aggregate from CDC NNDSS table for \"Hantavirus infection, non-hantavirus pulmonary syndrome\". Current week: 0. YTD 2026: 1.",
-      "summary_zh": "美国 CDC 通报 2026 年第 48 周汉坦病毒感染新增 0 例，年内累计 1 例。",
+      "summary_zh": "美国 CDC 通报第 48 周汉坦病毒新增 0 例，年内累计 1 例。",
       "key_facts_zh": [
         "美国 CDC",
         "新增 0 例",
@@ -39,11 +39,11 @@
       "time": "2026-11-22T17:14:03.000Z",
       "title_en": "Hantavirus cruise ship outbreak - NaTHNaC - Travel Health Pro",
       "body_en": "Hantavirus cruise ship outbreak NaTHNaC - Travel Health Pro",
-      "summary_zh": "英国旅行健康机构 NaTHNaC 发布邮轮汉坦病毒疫情旅行提示。",
+      "summary_zh": "英国 NaTHNaC 发布邮轮汉坦病毒疫情旅行健康提示。",
       "key_facts_zh": [
         "英国",
-        "旅行提示",
-        "邮轮"
+        "邮轮",
+        "旅行提示"
       ],
       "signal_strength": "medium"
     },
@@ -52,11 +52,11 @@
       "time": "2026-11-20T08:00:00.000Z",
       "title_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
       "body_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius Gavi, the Vaccine Alliance",
-      "summary_zh": "Gavi 报道科学家解析 MV Hondius 邮轮上汉坦病毒传播路径。",
+      "summary_zh": "Gavi 报道科学家解析 MV Hondius 邮轮汉坦病毒传播路径。",
       "key_facts_zh": [
-        "Gavi",
         "邮轮",
-        "传播路径"
+        "传播路径",
+        "Gavi"
       ],
       "signal_strength": "medium"
     },
@@ -65,11 +65,11 @@
       "time": "2026-11-18T08:00:00.000Z",
       "title_en": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina - CIDRAP",
       "body_en": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina CIDRAP",
-      "summary_zh": "分析未发现邮轮疫情毒株与阿根廷疫情毒株存在明确关联。",
+      "summary_zh": "分析称邮轮疫情毒株与阿根廷疫情毒株无明确关联。",
       "key_facts_zh": [
         "阿根廷",
-        "毒株关联",
-        "分析"
+        "毒株",
+        "无明确关联"
       ],
       "signal_strength": "medium"
     },
@@ -78,11 +78,11 @@
       "time": "2026-11-16T08:00:00.000Z",
       "title_en": "Person-to-Person Hantavirus Transmission Confirmed on Cruise Ship - Respiratory Therapy",
       "body_en": "Person-to-Person Hantavirus Transmission Confirmed on Cruise Ship Respiratory Therapy",
-      "summary_zh": "邮轮上确认出现汉坦病毒人际传播。",
+      "summary_zh": "邮轮上确认汉坦病毒人际传播。",
       "key_facts_zh": [
         "邮轮",
         "人际传播",
-        "汉坦病毒"
+        "确认"
       ],
       "signal_strength": "high"
     }
