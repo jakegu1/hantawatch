@@ -1,8 +1,8 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-16T01:52:51.406578+00:00",
-  "lastCollectedAt": "2026-12-16T01:52:51.402435+00:00",
-  "lastCollectedAtCn": "2026-12-16T09:52:51.402441+08:00",
+  "__generated_at": "2026-12-16T16:40:24.184006+00:00",
+  "lastCollectedAt": "2026-12-16T16:40:24.181991+00:00",
+  "lastCollectedAtCn": "2026-12-17T00:40:24.181996+08:00",
   "sources": {
     "who_don": {
       "entries": 5,
@@ -19,8 +19,8 @@
           "query": "汉坦病毒",
           "hl": "zh-CN",
           "fetched": 100,
-          "blocked": 1,
-          "no_signal": 13,
+          "blocked": 2,
+          "no_signal": 12,
           "duplicate": 0,
           "non_authoritative": 8,
           "kept": 3,
@@ -31,16 +31,8 @@
     "official_sources": {
       "entries": 12,
       "ok": true,
-      "okCount": 10,
-      "checkedAt": "2026-12-16T01:52:23.366334+00:00"
-    },
-    "surveillance_leads": {
-      "entries": 1,
-      "ok": true
-    },
-    "feeds_light_run": {
-      "ok": true,
-      "at": "2026-12-16T01:52:51.402435+00:00"
+      "okCount": 9,
+      "checkedAt": "2026-12-16T16:39:55.430567+00:00"
     }
   },
   "clusterCount": 1,

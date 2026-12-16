@@ -13705,6 +13705,20 @@
         "source_url": "",
         "time": "2026-12-03T11:34:07.000Z"
       }
+    ],
+    "rt-5c5d4fa80877aad2": [
+      {
+        "iso2": null,
+        "delta_confirmed": 0,
+        "delta_monitoring": 0,
+        "delta_deaths": 0,
+        "as_of": "2026-12-07",
+        "confidence": "low",
+        "reasoning_zh": "仅为ECDC汉坦病毒时间线页面标题，无具体国家与数字，无新增量。",
+        "update_id": "rt-5c5d4fa80877aad2",
+        "source_url": "",
+        "time": "2026-12-07T09:53:51.000Z"
+      }
     ]
   }
 }
