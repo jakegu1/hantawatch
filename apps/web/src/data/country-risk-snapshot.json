@@ -1,7 +1,7 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-15T00:25:47.046635+00:00",
-  "date": "2026-12-15",
+  "__generated_at": "2026-12-16T01:52:51.405469+00:00",
+  "date": "2026-12-16",
   "windowDays": 90,
   "freshnessWarningHours": 72,
   "countries": {
@@ -232,9 +232,8 @@
       "statusZh": "确诊输入",
       "riskSummaryZh": "西班牙累计 2 例确诊：首例 6 月 4 日自戈麦斯·乌利亚医院出院（连续两次阴性）；第 2 例 5 月 25 日阳性、症状轻微仍在院；另有 12 名乘客隔离监测中、持续阴性。",
       "stale": false,
-      "signalCount30d": 1,
-      "signalCount7d": 1,
-      "lastSignalAt": "2026-12-09T14:26:22+00:00",
+      "signalCount30d": 0,
+      "signalCount7d": 0,
       "importStatus": "imports_confirmed",
       "importDate": "2026-06-05"
     },
@@ -256,12 +255,12 @@
       "riskLevelZh": "关注",
       "evidenceLevel": "signal",
       "evidenceLevelZh": "报道线索",
-      "statusZh": "近 30 天有 2 条相关报道线索",
-      "riskSummaryZh": "近 30 天自动捕捉到 2 条相关报道，代表关注度上升，不等同于新增病例",
+      "statusZh": "近 30 天有 3 条相关报道线索",
+      "riskSummaryZh": "近 30 天自动捕捉到 3 条相关报道，代表关注度上升，不等同于新增病例",
       "stale": false,
-      "signalCount30d": 2,
+      "signalCount30d": 3,
       "signalCount7d": 1,
-      "lastSignalAt": "2026-12-11T13:45:00+00:00"
+      "lastSignalAt": "2026-12-11T14:51:56+00:00"
     },
     "CL": {
       "iso2": "CL",
@@ -269,12 +268,12 @@
       "riskLevelZh": "关注",
       "evidenceLevel": "signal",
       "evidenceLevelZh": "报道线索",
-      "statusZh": "近 30 天有 7 条相关报道线索",
-      "riskSummaryZh": "近 30 天自动捕捉到 7 条相关报道，代表关注度上升，不等同于新增病例",
+      "statusZh": "近 30 天有 5 条相关报道线索",
+      "riskSummaryZh": "近 30 天自动捕捉到 5 条相关报道，代表关注度上升，不等同于新增病例",
       "stale": false,
-      "signalCount30d": 7,
-      "signalCount7d": 6,
-      "lastSignalAt": "2026-12-14T22:54:53+00:00"
+      "signalCount30d": 5,
+      "signalCount7d": 4,
+      "lastSignalAt": "2026-12-14T22:44:36+00:00"
     },
     "BR": {
       "iso2": "BR",
