@@ -1,24 +1,56 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-17T12:19:12.947029+00:00",
+  "__generated_at": "2026-12-17T17:29:32.393386+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-17T12:19:09.581270+00:00",
+  "last_fetched": "2026-12-17T17:29:31.524707+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
   "updates": [
     {
+      "id": "rt-34f81c47abbffe22",
+      "time": "2026-12-17T16:19:10.000Z",
+      "title_en": "Top 5 Infectious Disease Content of 2026 - The American Journal of Managed Care",
+      "body_en": "Top 5 Infectious Disease Content of 2026 The American Journal of Managed Care",
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
+      "signal_strength": "medium"
+    },
+    {
+      "id": "rt-a3895252456dd542",
+      "time": "2026-12-17T14:55:40.000Z",
+      "title_en": "CEPI and Wellcome Leap project to accelerate next-generation RNA vaccine production - CEPI",
+      "body_en": "CEPI and Wellcome Leap project to accelerate next-generation RNA vaccine production CEPI",
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
+      "signal_strength": "medium"
+    },
+    {
       "id": "rt-56f6bf5ee1889174",
-      "time": "2026-12-16T00:37:06.000Z",
+      "time": "2026-12-16T16:47:00.000Z",
       "title_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years - CIDRAP",
       "body_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years CIDRAP",
-      "summary_zh": "科学家发现新汉坦病毒及一种新型沙粒病毒，后者或已隐匿传播数百万年。",
-      "key_facts_zh": [
-        "新汉坦病毒",
-        "沙粒病毒",
-        "科研发现"
-      ],
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
+      "signal_strength": "medium"
+    },
+    {
+      "id": "rt-06859dace19fa4b1",
+      "time": "2026-12-15T12:24:00.000Z",
+      "title_en": "Looking back at the year’s big health stories with Dr. Bogoch - CP24",
+      "body_en": "Looking back at the year’s big health stories with Dr. Bogoch CP24",
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
+      "signal_strength": "medium"
+    },
+    {
+      "id": "rt-4c669962e01f9019",
+      "time": "2026-12-14T11:30:00.000Z",
+      "title_en": "From Hantavirus To Sleep Maxxing: What Google Searches Revealed In 2026 - Health and Me",
+      "body_en": "From Hantavirus To Sleep Maxxing: What Google Searches Revealed In 2026 Health and Me",
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
       "signal_strength": "medium"
     },
     {
@@ -26,12 +58,26 @@
       "time": "2026-12-14T08:00:00.000Z",
       "title_en": "Swedish Research Council grants highlight Umeå University's strength in hantavirus research - Umeå universitet",
       "body_en": "Swedish Research Council grants highlight Umeå University's strength in hantavirus research Umeå universitet",
-      "summary_zh": "瑞典研究理事会拨款支持于默奥大学汉坦病毒研究。",
-      "key_facts_zh": [
-        "瑞典",
-        "于默奥大学",
-        "研究拨款"
-      ],
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
+      "signal_strength": "medium"
+    },
+    {
+      "id": "rt-de4c1101e4598fba",
+      "time": "2026-12-09T10:32:24.000Z",
+      "title_en": "'Gold rate today' becomes Google's most searched news topic globally in 2026; Iran,... - Moneycontrol.com",
+      "body_en": "'Gold rate today' becomes Google's most searched news topic globally in 2026; Iran,... Moneycontrol.com",
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
+      "signal_strength": "medium"
+    },
+    {
+      "id": "rt-5c5d4fa80877aad2",
+      "time": "2026-12-07T09:53:51.000Z",
+      "title_en": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
+      "body_en": "Hantavirus - timeline European Centre for Disease Prevention and Control (ECDC)",
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
       "signal_strength": "medium"
     },
     {
@@ -39,38 +85,17 @@
       "time": "2026-12-05T08:00:00.000Z",
       "title_en": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius - Government.nl",
       "body_en": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius Government.nl",
-      "summary_zh": "荷兰政府通报 MV Hondius 邮轮安第斯病毒疫情最新进展。",
-      "key_facts_zh": [
-        "荷兰",
-        "邮轮",
-        "安第斯病毒"
-      ],
-      "signal_strength": "high"
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
+      "signal_strength": "medium"
     },
     {
       "id": "rt-f2eb81fd0ff0f51c",
       "time": "2026-12-05T00:00:00.000Z",
       "title_en": "CDC NNDSS — Hantavirus infection (US, 2026 week 49): 0 new, 1 YTD",
       "body_en": "Weekly aggregate from CDC NNDSS table for \"Hantavirus infection, non-hantavirus pulmonary syndrome\". Current week: 0. YTD 2026: 1.",
-      "summary_zh": "美国 CDC 周报：第49周新增0例，2026年累计1例汉坦病毒感染。",
-      "key_facts_zh": [
-        "美国 CDC",
-        "新增 0 例",
-        "累计 1 例"
-      ],
-      "signal_strength": "high"
-    },
-    {
-      "id": "rt-64d195b59225d979",
-      "time": "2026-11-25T08:00:00.000Z",
-      "title_en": "Studies Trace Cruise Ship Hantavirus to Patagonia - Respiratory Therapy",
-      "body_en": "Studies Trace Cruise Ship Hantavirus to Patagonia Respiratory Therapy",
-      "summary_zh": "研究将邮轮汉坦病毒疫情溯源至巴塔哥尼亚地区。",
-      "key_facts_zh": [
-        "邮轮",
-        "巴塔哥尼亚",
-        "溯源研究"
-      ],
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
       "signal_strength": "medium"
     },
     {
@@ -78,25 +103,17 @@
       "time": "2026-11-22T17:14:03.000Z",
       "title_en": "Hantavirus cruise ship outbreak - NaTHNaC - Travel Health Pro",
       "body_en": "Hantavirus cruise ship outbreak NaTHNaC - Travel Health Pro",
-      "summary_zh": "英国 NaTHNaC 发布邮轮汉坦病毒疫情旅行健康通报。",
-      "key_facts_zh": [
-        "NaTHNaC",
-        "邮轮",
-        "疫情通报"
-      ],
-      "signal_strength": "high"
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
+      "signal_strength": "medium"
     },
     {
       "id": "rt-194d58edd52a3b8a",
       "time": "2026-11-20T08:00:00.000Z",
       "title_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
       "body_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius Gavi, the Vaccine Alliance",
-      "summary_zh": "科学家解析 MV Hondius 邮轮上汉坦病毒的传播过程。",
-      "key_facts_zh": [
-        "MV Hondius",
-        "邮轮",
-        "传播分析"
-      ],
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
       "signal_strength": "medium"
     },
     {
@@ -104,12 +121,8 @@
       "time": "2026-11-18T08:00:00.000Z",
       "title_en": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina - CIDRAP",
       "body_en": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina CIDRAP",
-      "summary_zh": "分析称邮轮疫情毒株与阿根廷疫情毒株无明确关联。",
-      "key_facts_zh": [
-        "阿根廷",
-        "邮轮",
-        "毒株比对"
-      ],
+      "summary_zh": "[翻译失败 · 请参考英文原文]",
+      "key_facts_zh": [],
       "signal_strength": "medium"
     }
   ]
