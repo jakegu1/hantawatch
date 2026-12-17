@@ -1,8 +1,8 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-17T04:35:38.131393+00:00",
-  "lastCollectedAt": "2026-12-17T04:35:38.129360+00:00",
-  "lastCollectedAtCn": "2026-12-17T12:35:38.129366+08:00",
+  "__generated_at": "2026-12-17T12:19:12.946644+00:00",
+  "lastCollectedAt": "2026-12-17T12:19:12.943602+00:00",
+  "lastCollectedAtCn": "2026-12-17T20:19:12.943608+08:00",
   "sources": {
     "who_don": {
       "entries": 5,
@@ -31,16 +31,8 @@
     "official_sources": {
       "entries": 12,
       "ok": true,
-      "okCount": 8,
-      "checkedAt": "2026-12-17T04:34:49.151067+00:00"
-    },
-    "surveillance_leads": {
-      "entries": 0,
-      "ok": false
-    },
-    "feeds_light_run": {
-      "ok": true,
-      "at": "2026-12-17T04:35:38.129360+00:00"
+      "okCount": 10,
+      "checkedAt": "2026-12-17T12:18:56.544186+00:00"
     }
   },
   "clusterCount": 1,
