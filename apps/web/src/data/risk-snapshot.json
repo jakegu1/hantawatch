@@ -1,6 +1,6 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-18T03:51:11.339504+00:00",
+  "__generated_at": "2026-12-18T11:57:25.031181+00:00",
   "date": "2026-12-18",
   "currentHpi": {
     "total": 31,
@@ -40,7 +40,7 @@
       "distanceFromChinaKm": 16500,
       "serotypeId": "andes"
     },
-    "updatedAt": "2026-12-18T03:51:04.800219+00:00"
+    "updatedAt": "2026-12-18T11:57:17.703533+00:00"
   },
   "baseHpi": {
     "total": 24,
@@ -80,7 +80,7 @@
       "distanceFromChinaKm": 16500,
       "serotypeId": "andes"
     },
-    "updatedAt": "2026-12-18T03:51:04.800219+00:00"
+    "updatedAt": "2026-12-18T11:57:17.703533+00:00"
   },
   "nearestImport": {
     "iso2": "FR",
@@ -110,8 +110,29 @@
     "oneLine": "最近相关输入监测在法国（确诊输入），距中国大陆约 8,400 km；源头仍为MV Hondius 邮轮安第斯型聚集疫情，距中国约 16,500 km，HPI 指数持平（当前 31，一般关注），国内 HFRS 处于基线正常范围。",
     "daysSinceLastIntlAlert": 169,
     "whoDaysSinceOfficialUpdate": 169,
-    "cluesLast24h": 5,
+    "cluesLast24h": 4,
     "headline24h": "",
-    "structuralLine": "最近相关输入监测在法国（确诊输入），距中国大陆约 8,400 km；源头仍为MV Hondius 邮轮安第斯型聚集疫情，距中国约 16,500 km，HPI 指数持平（当前 31，一般关注），国内 HFRS 处于基线正常范围。"
+    "structuralLine": "最近相关输入监测在法国（确诊输入），距中国大陆约 8,400 km；源头仍为MV Hondius 邮轮安第斯型聚集疫情，距中国约 16,500 km，HPI 指数持平（当前 31，一般关注），国内 HFRS 处于基线正常范围。",
+    "latestChange": "12月18日无新增官方确认；荷兰通报邮轮疫情进展，美国CDC第49周汉坦病毒新增0例。",
+    "situation": "WHO数据自7月2日后未更新，期间由各国卫生部公告与ArcGIS监测补足；荷兰、英国等维持随访，邮轮相关接触者仍在监测，待WHO复核。",
+    "riskJudgment": "中国大陆无相关病例，国内HFRS处于基线正常范围；普通公众风险低，邮轮乘客与密切接触者需继续随访。",
+    "newCases": "12月18日无新增确诊或初筛阳性；美国CDC第49周新增0例。",
+    "sourceSummary": "主要依据WHO DON、各国卫生部公告及ArcGIS专业监测。",
+    "shareLine": "WHO 7/2公布累计13例（169天前）；其后暂无新增待复核确诊，荷兰、南非、瑞士为随访更新；中国大陆无相关病例，国内HFRS基线正常。",
+    "watchFocus": [
+      "邮轮接触者随访",
+      "WHO数据复核",
+      "国内HFRS基线"
+    ],
+    "evidence": [
+      "WHO DON 7/2更新",
+      "ArcGIS ANDV监测",
+      "美国CDC周报第49周"
+    ],
+    "_guardrail_warnings": [
+      "shareline_pending_sanitized: no pending confirmed deltas",
+      "brief contains \"49\" which is not in allowed set [0, 1, 2, 3, 4, 6, 7, 11, 13, 28, 31, 8400, 16500]",
+      "brief contains \"49\" which is not in allowed set [0, 1, 2, 3, 4, 6, 7, 11, 13, 28, 31, 8400, 16500]"
+    ]
   }
 }
