@@ -1,9 +1,9 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-18T14:34:25.857025+00:00",
+  "__generated_at": "2026-12-18T17:27:40.896791+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-18T14:34:25.101676+00:00",
+  "last_fetched": "2026-12-18T17:27:38.617660+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
@@ -17,7 +17,7 @@
       "key_facts_zh": [
         "美国",
         "新汉坦病毒",
-        "沙粒病毒"
+        "CIDRAP"
       ],
       "signal_strength": "medium"
     },
@@ -29,8 +29,7 @@
       "summary_zh": "CEPI 与 Wellcome Leap 启动项目加速下一代 RNA 疫苗生产。",
       "key_facts_zh": [
         "CEPI",
-        "RNA 疫苗",
-        "研发进展"
+        "RNA 疫苗"
       ],
       "signal_strength": "medium"
     },
@@ -65,7 +64,7 @@
       "time": "2026-12-05T00:00:00.000Z",
       "title_en": "CDC NNDSS — Hantavirus infection (US, 2026 week 49): 0 new, 1 YTD",
       "body_en": "Weekly aggregate from CDC NNDSS table for \"Hantavirus infection, non-hantavirus pulmonary syndrome\". Current week: 0. YTD 2026: 1.",
-      "summary_zh": "美国 CDC 第 49 周汉坦病毒感染新增 0 例，年内累计 1 例。",
+      "summary_zh": "美国 CDC 通报第49周汉坦病毒感染新增0例，年内累计1例。",
       "key_facts_zh": [
         "美国 CDC",
         "新增 0 例",
@@ -74,30 +73,54 @@
       "signal_strength": "high"
     },
     {
+      "id": "rt-bbbcf2714897294a",
+      "time": "2026-12-03T11:34:07.000Z",
+      "title_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
+      "body_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention the-innovation.org",
+      "summary_zh": "综述汉坦病毒致病机制与宿主导向治疗研究进展。",
+      "key_facts_zh": [
+        "汉坦病毒",
+        "治疗研究"
+      ],
+      "signal_strength": "medium"
+    },
+    {
       "id": "rt-64d195b59225d979",
       "time": "2026-11-25T08:00:00.000Z",
       "title_en": "Studies Trace Cruise Ship Hantavirus to Patagonia - Respiratory Therapy",
       "body_en": "Studies Trace Cruise Ship Hantavirus to Patagonia Respiratory Therapy",
-      "summary_zh": "研究将邮轮汉坦病毒溯源至阿根廷巴塔哥尼亚地区。",
+      "summary_zh": "研究将邮轮汉坦病毒疫情溯源至阿根廷巴塔哥尼亚。",
       "key_facts_zh": [
-        "阿根廷",
         "邮轮",
-        "溯源研究"
+        "阿根廷",
+        "溯源"
       ],
-      "signal_strength": "medium"
+      "signal_strength": "high"
+    },
+    {
+      "id": "rt-c13a8fd000ed1e3a",
+      "time": "2026-11-22T17:14:03.000Z",
+      "title_en": "Hantavirus cruise ship outbreak - NaTHNac: travel health pro",
+      "body_en": "Hantavirus cruise ship outbreak NaTHNac: travel health pro",
+      "summary_zh": "旅行健康机构通报邮轮汉坦病毒疫情。",
+      "key_facts_zh": [
+        "邮轮",
+        "疫情通报"
+      ],
+      "signal_strength": "high"
     },
     {
       "id": "rt-194d58edd52a3b8a",
       "time": "2026-11-20T08:00:00.000Z",
       "title_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
       "body_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius Gavi, the Vaccine Alliance",
-      "summary_zh": "科学家解析 MV Hondius 邮轮上汉坦病毒的传播过程。",
+      "summary_zh": "科学家解析 MV Hondius 邮轮上汉坦病毒传播路径。",
       "key_facts_zh": [
-        "MV Hondius",
         "邮轮",
-        "传播研究"
+        "MV Hondius",
+        "传播路径"
       ],
-      "signal_strength": "medium"
+      "signal_strength": "high"
     }
   ]
 }
