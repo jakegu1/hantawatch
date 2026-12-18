@@ -1,9 +1,9 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-18T21:33:46.981800+00:00",
+  "__generated_at": "2026-12-18T23:16:05.430622+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-18T21:33:44.506683+00:00",
+  "last_fetched": "2026-12-18T23:16:04.531204+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
@@ -13,11 +13,11 @@
       "time": "2026-12-16T16:47:00.000Z",
       "title_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years - CIDRAP",
       "body_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years CIDRAP",
-      "summary_zh": "美国 CIDRAP 报道科学家发现新汉坦病毒及一种新型沙粒病毒。",
+      "summary_zh": "科学家发现新汉坦病毒及一种新型沙粒病毒。",
       "key_facts_zh": [
-        "美国",
         "新汉坦病毒",
-        "CIDRAP"
+        "沙粒病毒",
+        "研究进展"
       ],
       "signal_strength": "medium"
     },
@@ -26,7 +26,7 @@
       "time": "2026-12-16T08:00:00.000Z",
       "title_en": "CEPI and Wellcome Leap project to accelerate next-generation RNA vaccine production - CEPI",
       "body_en": "CEPI and Wellcome Leap project to accelerate next-generation RNA vaccine production CEPI",
-      "summary_zh": "CEPI 与 Wellcome Leap 启动项目，加速下一代 RNA 疫苗生产。",
+      "summary_zh": "CEPI 与 Wellcome Leap 启动项目加速下一代 RNA 疫苗生产。",
       "key_facts_zh": [
         "CEPI",
         "RNA 疫苗",
@@ -80,9 +80,8 @@
       "body_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention the-innovation.org",
       "summary_zh": "学术综述：汉坦病毒致病机制与宿主导向治疗研究进展。",
       "key_facts_zh": [
-        "汉坦病毒",
-        "机制研究",
-        "治疗进展"
+        "学术综述",
+        "治疗研究"
       ],
       "signal_strength": "medium"
     },
@@ -94,7 +93,7 @@
       "summary_zh": "研究将邮轮汉坦病毒疫情溯源至阿根廷巴塔哥尼亚。",
       "key_facts_zh": [
         "邮轮",
-        "巴塔哥尼亚",
+        "阿根廷",
         "溯源"
       ],
       "signal_strength": "high"
@@ -106,22 +105,22 @@
       "body_en": "Hantavirus cruise ship outbreak NaTHNac: travel health pro",
       "summary_zh": "英国旅行健康机构通报邮轮汉坦病毒疫情。",
       "key_facts_zh": [
+        "英国",
         "邮轮",
-        "疫情通报",
         "旅行健康"
       ],
-      "signal_strength": "high"
+      "signal_strength": "medium"
     },
     {
       "id": "rt-194d58edd52a3b8a",
       "time": "2026-11-20T08:00:00.000Z",
       "title_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
       "body_en": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius Gavi, the Vaccine Alliance",
-      "summary_zh": "科学家解析 MV Hondius 邮轮上汉坦病毒传播过程。",
+      "summary_zh": "科学家解析 MV Hondius 邮轮上汉坦病毒传播路径。",
       "key_facts_zh": [
-        "MV Hondius",
         "邮轮",
-        "传播链"
+        "MV Hondius",
+        "传播路径"
       ],
       "signal_strength": "high"
     }
