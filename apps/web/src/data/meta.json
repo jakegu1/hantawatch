@@ -20,9 +20,9 @@
           "hl": "zh-CN",
           "fetched": 100,
           "blocked": 2,
-          "no_signal": 16,
+          "no_signal": 15,
           "duplicate": 0,
-          "non_authoritative": 4,
+          "non_authoritative": 5,
           "kept": 3,
           "ok": true
         }
@@ -33,6 +33,14 @@
       "ok": true,
       "okCount": 10,
       "checkedAt": "2026-12-20T16:46:46.344371+00:00"
+    },
+    "surveillance_leads": {
+      "entries": 0,
+      "ok": false
+    },
+    "feeds_light_run": {
+      "ok": true,
+      "at": "2026-12-20T16:47:01.635679+00:00"
     }
   },
   "clusterCount": 1,
