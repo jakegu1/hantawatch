@@ -1,9 +1,9 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-21T14:10:52.020120+00:00",
+  "__generated_at": "2026-12-21T18:29:07.636237+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-21T14:10:49.674114+00:00",
+  "last_fetched": "2026-12-21T18:29:06.776026+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
@@ -13,11 +13,11 @@
       "time": "2026-12-16T16:47:00.000Z",
       "title_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years - CIDRAP",
       "body_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years CIDRAP",
-      "summary_zh": "科学家发现新汉坦病毒及一种可能已隐匿传播数百万年的新沙粒病毒。",
+      "summary_zh": "科学家发现新汉坦病毒及一种新型沙粒病毒。",
       "key_facts_zh": [
         "新汉坦病毒",
         "沙粒病毒",
-        "研究"
+        "研究进展"
       ],
       "signal_strength": "medium"
     },
@@ -26,11 +26,11 @@
       "time": "2026-12-15T14:14:29.000Z",
       "title_en": "Hantavirus at sea: cruise-linked cardiopulmonary disease and the emerging maritime interface of rodent-borne zoonoses | Verma | International Maritime Health - Via Medica Journals",
       "body_en": "Hantavirus at sea: cruise-linked cardiopulmonary disease and the emerging maritime interface of rodent-borne zoonoses | Verma | International Maritime Health Via Medica Journals",
-      "summary_zh": "学术论文分析邮轮相关心肺疾病与鼠传人畜共患病海上传播界面。",
+      "summary_zh": "研究分析邮轮相关心肺疾病与鼠传人畜共患病。",
       "key_facts_zh": [
         "邮轮",
         "心肺疾病",
-        "学术论文"
+        "鼠传疾病"
       ],
       "signal_strength": "medium"
     },
@@ -39,7 +39,7 @@
       "time": "2026-12-05T00:00:00.000Z",
       "title_en": "CDC NNDSS — Hantavirus infection (US, 2026 week 49): 0 new, 1 YTD",
       "body_en": "Weekly aggregate from CDC NNDSS table for \"Hantavirus infection, non-hantavirus pulmonary syndrome\". Current week: 0. YTD 2026: 1.",
-      "summary_zh": "美国 CDC 第49周通报：非肺综合征汉坦病毒感染新增0例，年内累计1例。",
+      "summary_zh": "美国 CDC 通报第49周汉坦病毒感染新增0例，年内累计1例。",
       "key_facts_zh": [
         "美国 CDC",
         "新增 0 例",
@@ -52,11 +52,11 @@
       "time": "2026-12-03T11:34:07.000Z",
       "title_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
       "body_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention the-innovation.org",
-      "summary_zh": "综述汉坦病毒入侵机制、发病机理及宿主导向治疗研究进展。",
+      "summary_zh": "综述汉坦病毒致病机制与宿主靶向治疗进展。",
       "key_facts_zh": [
-        "发病机理",
-        "治疗研究",
-        "综述"
+        "致病机制",
+        "宿主靶向治疗",
+        "研究进展"
       ],
       "signal_strength": "medium"
     },
@@ -65,24 +65,11 @@
       "time": "2026-11-25T08:00:00.000Z",
       "title_en": "Studies Trace Cruise Ship Hantavirus to Patagonia - Respiratory Therapy",
       "body_en": "Studies Trace Cruise Ship Hantavirus to Patagonia Respiratory Therapy",
-      "summary_zh": "研究将邮轮汉坦病毒疫情溯源至巴塔哥尼亚地区。",
+      "summary_zh": "研究将邮轮汉坦病毒病例溯源至巴塔哥尼亚。",
       "key_facts_zh": [
         "邮轮",
         "巴塔哥尼亚",
         "溯源"
-      ],
-      "signal_strength": "medium"
-    },
-    {
-      "id": "rt-c13a8fd000ed1e3a",
-      "time": "2026-11-22T17:14:03.000Z",
-      "title_en": "Hantavirus cruise ship outbreak - NaTHNac: travel health pro",
-      "body_en": "Hantavirus cruise ship outbreak NaTHNac: travel health pro",
-      "summary_zh": "英国旅行健康机构发布邮轮汉坦病毒疫情通报。",
-      "key_facts_zh": [
-        "邮轮",
-        "疫情通报",
-        "旅行健康"
       ],
       "signal_strength": "medium"
     }
