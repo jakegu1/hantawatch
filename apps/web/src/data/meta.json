@@ -12,18 +12,18 @@
       "ok": true
     },
     "news_leads": {
-      "entries": 3,
-      "ok": true,
+      "entries": 0,
+      "ok": false,
       "perQuery": [
         {
           "query": "汉坦病毒",
           "hl": "zh-CN",
           "fetched": 100,
-          "blocked": 2,
-          "no_signal": 15,
+          "blocked": 0,
+          "no_signal": 11,
           "duplicate": 0,
-          "non_authoritative": 5,
-          "kept": 3,
+          "non_authoritative": 14,
+          "kept": 0,
           "ok": true
         }
       ]
