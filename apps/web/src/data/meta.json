@@ -12,18 +12,18 @@
       "ok": true
     },
     "news_leads": {
-      "entries": 4,
-      "ok": true,
+      "entries": 0,
+      "ok": false,
       "perQuery": [
         {
           "query": "汉坦病毒",
           "hl": "zh-CN",
           "fetched": 100,
-          "blocked": 1,
-          "no_signal": 16,
+          "blocked": 0,
+          "no_signal": 12,
           "duplicate": 0,
-          "non_authoritative": 4,
-          "kept": 4,
+          "non_authoritative": 13,
+          "kept": 0,
           "ok": true
         }
       ]
@@ -33,6 +33,14 @@
       "ok": true,
       "okCount": 10,
       "checkedAt": "2026-12-22T06:30:59.167495+00:00"
+    },
+    "surveillance_leads": {
+      "entries": 0,
+      "ok": false
+    },
+    "feeds_light_run": {
+      "ok": true,
+      "at": "2026-12-22T06:31:11.559741+00:00"
     }
   },
   "clusterCount": 1,
