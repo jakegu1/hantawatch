@@ -1,9 +1,9 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-23T22:32:24.155735+00:00",
+  "__generated_at": "2026-12-24T02:07:49.854853+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-23T22:32:21.279522+00:00",
+  "last_fetched": "2026-12-24T02:07:49.078620+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
@@ -26,11 +26,11 @@
       "time": "2026-12-12T00:00:00.000Z",
       "title_en": "CDC NNDSS — Hantavirus infection (US, 2026 week 50): 0 new, 1 YTD",
       "body_en": "Weekly aggregate from CDC NNDSS table for \"Hantavirus infection, non-hantavirus pulmonary syndrome\". Current week: 0. YTD 2026: 1.",
-      "summary_zh": "美国 CDC 第50周通报：非肺综合征汉坦病毒感染新增0例，年内累计1例。",
+      "summary_zh": "美国 CDC 通报第 50 周汉坦病毒感染新增 0 例，年内累计 1 例。",
       "key_facts_zh": [
         "美国 CDC",
         "新增 0 例",
-        "年内 1 例"
+        "累计 1 例"
       ],
       "signal_strength": "high"
     },
@@ -39,11 +39,11 @@
       "time": "2026-12-03T11:34:07.000Z",
       "title_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
       "body_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention the-innovation.org",
-      "summary_zh": "综述论文阐述汉坦病毒致病机制及宿主导向治疗与预防进展。",
+      "summary_zh": "综述论文阐述汉坦病毒致病机制与宿主导向治疗的研究进展。",
       "key_facts_zh": [
         "致病机制",
         "治疗研究",
-        "综述"
+        "学术综述"
       ],
       "signal_strength": "medium"
     }
