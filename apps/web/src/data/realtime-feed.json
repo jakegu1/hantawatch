@@ -1,9 +1,9 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2026-12-25T13:00:24.748794+00:00",
+  "__generated_at": "2026-12-25T16:57:53.598072+00:00",
   "source_name": "Realtime Feed",
   "source_url": "https://hantaflow.com/api/languages/en.json",
-  "last_fetched": "2026-12-25T13:00:20.755012+00:00",
+  "last_fetched": "2026-12-25T16:57:52.699084+00:00",
   "machine_translated": true,
   "translator_model": "deepseek-v4-flash",
   "disclaimer_zh": "本区块汇聚实时动态，经 AI 翻译为中文摘要。AI 翻译可能存在偏差，关键判断请以蓝色「官方通报」为准。",
@@ -13,7 +13,7 @@
       "time": "2026-12-16T16:47:00.000Z",
       "title_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years - CIDRAP",
       "body_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years CIDRAP",
-      "summary_zh": "科学家发现新汉坦病毒及一种新型沙粒病毒。",
+      "summary_zh": "科学家发现新汉坦病毒及一种可能已隐匿传播数百万年的新沙粒病毒。",
       "key_facts_zh": [
         "新汉坦病毒",
         "沙粒病毒",
@@ -26,7 +26,7 @@
       "time": "2026-12-12T00:00:00.000Z",
       "title_en": "CDC NNDSS — Hantavirus infection (US, 2026 week 50): 0 new, 1 YTD",
       "body_en": "Weekly aggregate from CDC NNDSS table for \"Hantavirus infection, non-hantavirus pulmonary syndrome\". Current week: 0. YTD 2026: 1.",
-      "summary_zh": "美国 CDC 通报第50周汉坦病毒感染新增0例，年内累计1例。",
+      "summary_zh": "美国 CDC 第50周通报：非肺综合征汉坦病毒感染新增0例，年内累计1例。",
       "key_facts_zh": [
         "美国 CDC",
         "新增 0 例",
@@ -39,11 +39,11 @@
       "time": "2026-12-03T11:34:07.000Z",
       "title_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
       "body_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention the-innovation.org",
-      "summary_zh": "综述阐述汉坦病毒致病机制与宿主导向治疗进展。",
+      "summary_zh": "综述阐述汉坦病毒致病机制进展，从病毒入侵到宿主导向治疗与预防。",
       "key_facts_zh": [
         "致病机制",
-        "治疗研究",
-        "综述"
+        "宿主导向治疗",
+        "研究进展"
       ],
       "signal_strength": "medium"
     }
