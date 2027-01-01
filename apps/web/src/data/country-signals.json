@@ -1,6 +1,6 @@
 {
   "__generated_by": "hantawatch-collector@0.1.0",
-  "__generated_at": "2027-01-01T05:15:13.319674+00:00",
+  "__generated_at": "2027-01-01T09:06:08.202877+00:00",
   "windowDays": 30,
   "source": "https://hantaflow.com/api/signals.json",
   "countries": {
@@ -15,6 +15,12 @@
       "signalCount30d": 3,
       "signalCount7d": 0,
       "lastSignalAt": "2026-12-20T22:32:03+00:00"
+    },
+    "US": {
+      "iso2": "US",
+      "signalCount30d": 1,
+      "signalCount7d": 0,
+      "lastSignalAt": "2026-12-19T00:00:00+00:00"
     },
     "FR": {
       "iso2": "FR",
