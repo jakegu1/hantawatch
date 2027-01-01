@@ -33,6 +33,14 @@
       "ok": true,
       "okCount": 10,
       "checkedAt": "2027-01-01T14:27:51.767148+00:00"
+    },
+    "surveillance_leads": {
+      "entries": 0,
+      "ok": false
+    },
+    "feeds_light_run": {
+      "ok": true,
+      "at": "2027-01-01T14:28:07.756820+00:00"
     }
   },
   "clusterCount": 1,
